@@ -1,0 +1,14 @@
+.git
+.github
+docs
+.env
+*.log
+**/__pycache__
+**/*.pyc
+**/*.pyo
+**/*.pyd
+**/node_modules
+**/dist
+**/staticfiles
+**/media
+*.md
